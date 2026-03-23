@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="booking-page">
+
+<h1 style="text-align:center;">Book Your Ticket 🎫</h1>
+
+<form id="ticketForm">
+    <select id="transportType">
+        <option value="bus">Bus</option>
+        <option value="train">Train</option>
+        <option value="flight">Flight</option>
+    </select><br>
+
+    <input type="text" id="from" placeholder="From"><br>
+    <input type="text" id="to" placeholder="To"><br>
+    <input type="number" id="seats" value="1" placeholder="Number of seats"><br>
+    <input type="date" id="date"><br>
+    <input type="time" id="time"><br>
+    <input type="number" id="amount" placeholder="Enter amount"><br>
+
+    <button type="submit">Search & Book</button>
+</form>
+
+<div id="vehicleList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

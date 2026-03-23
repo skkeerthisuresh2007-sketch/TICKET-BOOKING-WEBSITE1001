@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Ticket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="ticket-page">
+
+<div class="ticket-box">
+    <h2 style="color:#00ff99;">Booking Confirmed ✅</h2>
+    <h1>🎫 Your Ticket</h1>
+
+    <h2 id="amountMain">₹0</h2>
+    <p>Amount: <span id="finalAmountMain">₹0</span></p>
+
+    <p>From: <span id="fromMain"></span></p>
+    <p>To: <span id="toMain"></span></p>
+    <p>Seats: <span id="seatsMain"></span></p>
+    <p>Date: <span id="dateMain"></span></p>
+    <p>Time: <span id="timeMain"></span></p>
+
+    <p class="status">Confirmed ✅</p>
+</div>
+
+<button onclick="window.print()">Download Ticket</button>
+
+<script src="script.js"></script>
+</body>
+</html>
